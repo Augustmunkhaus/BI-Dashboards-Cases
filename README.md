@@ -6,7 +6,7 @@ Værktøjer: Power BI, Power Query, DAX
 ## Måltidskasser
 Dashboard der besvarer:
 Hvorfor kan det være at nogle kunder stopper
-deres abonnement? Er det pga. af dårlig levering,
+deres abonnement? Er det pga. dårlig levering,
 lav kundetilfredshed, dårlige
 markedsføringskampagner eller?
 
